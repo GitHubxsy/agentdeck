@@ -1,0 +1,26 @@
+# macOS
+.DS_Store
+
+# Xcode user-specific state
+xcuserdata/
+*.xcuserstate
+*.xcscmblueprint
+DerivedData/
+
+# Swift build products
+.build/
+.swiftpm/
+
+# Local dependencies and logs
+node_modules/
+*.log
+
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+*.p12
+*.cer
+*.pem
+*.key
+*.mobileprovision

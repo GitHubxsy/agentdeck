@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="520" viewBox="0 0 1200 520">
+  <rect width="1200" height="520" rx="40" fill="#fbfbf7"/>
+  <text x="70" y="78" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="34" font-weight="700" fill="#111">一次任务如何流转</text>
+  <text x="70" y="118" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="19" fill="#68707a">从一句需求，到手机上的实时状态与审批</text>
+  <path d="M140 292 H1050" stroke="#dce2e8" stroke-width="10" stroke-linecap="round"/>
+  <g font-family="-apple-system, BlinkMacSystemFont, sans-serif" text-anchor="middle">
+    <circle cx="150" cy="292" r="48" fill="#c4ff05"/><text x="150" y="302" font-size="28" font-weight="700">1</text>
+    <text x="150" y="380" font-size="22" font-weight="700" fill="#111">输入任务</text><text x="150" y="414" font-size="17" fill="#68707a">文字或语音</text>
+    <circle cx="375" cy="292" r="48" fill="#83b8ff"/><text x="375" y="302" font-size="28" font-weight="700">2</text>
+    <text x="375" y="380" font-size="22" font-weight="700" fill="#111">创建 Agent</text><text x="375" y="414" font-size="17" fill="#68707a">选择推理深度</text>
+    <circle cx="600" cy="292" r="48" fill="#7aefae"/><text x="600" y="302" font-size="28" font-weight="700">3</text>
+    <text x="600" y="380" font-size="22" font-weight="700" fill="#111">Codex 执行</text><text x="600" y="414" font-size="17" fill="#68707a">Bridge 同步状态</text>
+    <circle cx="825" cy="292" r="48" fill="#ffd86b"/><text x="825" y="302" font-size="28" font-weight="700">4</text>
+    <text x="825" y="380" font-size="22" font-weight="700" fill="#111">需要确认</text><text x="825" y="414" font-size="17" fill="#68707a">接受或拒绝</text>
+    <circle cx="1050" cy="292" r="48" fill="#ff91b6"/><text x="1050" y="302" font-size="28" font-weight="700">5</text>
+    <text x="1050" y="380" font-size="22" font-weight="700" fill="#111">完成归档</text><text x="1050" y="414" font-size="17" fill="#68707a">Activity 可追踪</text>
+  </g>
+</svg>

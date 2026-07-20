@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="620" viewBox="0 0 1200 620">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fbfbf7"/><stop offset="1" stop-color="#eef4fb"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="10" stdDeviation="12" flood-opacity=".10"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="620" rx="40" fill="url(#bg)"/>
+  <text x="70" y="82" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="34" font-weight="700" fill="#111">AgentDeck 技术架构</text>
+  <text x="70" y="122" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="19" fill="#68707a">手机负责交互，Mac Bridge 负责安全地调用本地 Codex</text>
+
+  <g filter="url(#shadow)">
+    <rect x="70" y="190" width="280" height="300" rx="34" fill="#fff"/>
+    <circle cx="120" cy="245" r="23" fill="#c4ff05"/>
+    <text x="160" y="255" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="27" font-weight="700" fill="#111">iPhone App</text>
+    <text x="105" y="325" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="20" fill="#4e5661">SwiftUI 原生界面</text>
+    <text x="105" y="365" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="20" fill="#4e5661">Agent 状态与控制键</text>
+    <text x="105" y="405" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="20" fill="#4e5661">语音、触感、App Intents</text>
+    <rect x="105" y="440" width="150" height="34" rx="17" fill="#edf5ff"/>
+    <text x="126" y="463" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="16" fill="#3977b9">iOS 17+</text>
+  </g>
+
+  <g filter="url(#shadow)">
+    <rect x="460" y="190" width="280" height="300" rx="34" fill="#fff"/>
+    <circle cx="510" cy="245" r="23" fill="#83b8ff"/>
+    <text x="550" y="255" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="27" font-weight="700" fill="#111">Mac Bridge</text>
+    <text x="495" y="325" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="20" fill="#4e5661">Node.js HTTP API</text>
+    <text x="495" y="365" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="20" fill="#4e5661">Bearer Token 鉴权</text>
+    <text x="495" y="405" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="20" fill="#4e5661">任务、状态与审批转发</text>
+    <rect x="495" y="440" width="180" height="34" rx="17" fill="#edf5ff"/>
+    <text x="516" y="463" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="16" fill="#3977b9">可信局域网</text>
+  </g>
+
+  <g filter="url(#shadow)">
+    <rect x="850" y="190" width="280" height="300" rx="34" fill="#111"/>
+    <circle cx="900" cy="245" r="23" fill="#7aefae"/>
+    <text x="940" y="255" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="27" font-weight="700" fill="#fff">Codex</text>
+    <text x="885" y="325" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="20" fill="#d5d9df">codex app-server</text>
+    <text x="885" y="365" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="20" fill="#d5d9df">真实 Thread 与 Turn</text>
+    <text x="885" y="405" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="20" fill="#d5d9df">复用 Mac 本地登录</text>
+    <rect x="885" y="440" width="178" height="34" rx="17" fill="#25352e"/>
+    <text x="905" y="463" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="16" fill="#7aefae">凭证不进手机</text>
+  </g>
+
+  <path d="M365 340 H445" stroke="#9aa4b0" stroke-width="5" stroke-linecap="round"/>
+  <path d="M430 326 L448 340 L430 354" fill="none" stroke="#9aa4b0" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M755 340 H835" stroke="#9aa4b0" stroke-width="5" stroke-linecap="round"/>
+  <path d="M820 326 L838 340 L820 354" fill="none" stroke="#9aa4b0" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
