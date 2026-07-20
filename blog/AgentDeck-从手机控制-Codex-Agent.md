@@ -70,3 +70,9 @@ iPhone 不直接保存 Codex 登录凭证。Mac 上的轻量 Node.js Bridge 复�
 - App Intents、语音输入与触感反馈；
 - AgentDeck → Mac Bridge → Codex app-server 的真实链路；
 - 局域网 Token 鉴权与连接测试页。
+
+## 最后的体验
+
+实际使用后，App 版的体验并没有想象中好。此类高频控制更需要实体按键带来的触感、盲操作和即时反馈，触屏很难完全替代。
+
+因此，AgentDeck 将暂停后续迭代，等待自定义键盘到手后再继续探索更合适的实体交互方案。
