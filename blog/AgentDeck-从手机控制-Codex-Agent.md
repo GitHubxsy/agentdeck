@@ -2,6 +2,8 @@
 
 > 一个原生 SwiftUI 应用，把启动任务、查看状态、审批变更和触发常用技能，做成直观、可触摸的移动控制面板。
 
+项目地址：[GitHubxsy/agentdeck](https://github.com/GitHubxsy/agentdeck)
+
 ![真实 Codex Micro 与 AgentDeck App](images/agentdeck-hero-v2.png)
 
 ## 背景：先复刻一个 App 版本
